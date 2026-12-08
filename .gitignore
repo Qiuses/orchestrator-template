@@ -1,0 +1,7 @@
+# Single-machine runtime cache, logs, and temporary files (never sync across machines)
+.local/
+*.bak
+*.tmp
+.DS_Store
+__pycache__/
+*.pyc
