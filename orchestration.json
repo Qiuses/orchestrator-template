@@ -1,0 +1,13 @@
+{
+  "preset": "general",
+  "collab_mode": "auto",
+  "primary_builder": "auto",
+  "reviewer": "auto",
+  "researcher": "auto",
+  "report_model_first": false,
+  "require_verification": false,
+  "max_rework_rounds": 2,
+  "forbid_auto_commit": true,
+  "response_style": "简洁直接的中文，结论先行，不铺垫不奉承；不确定直说，绝不编造事实。",
+  "custom_rules": ""
+}
