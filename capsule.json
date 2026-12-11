@@ -1,0 +1,7 @@
+{
+  "skill_alias": "my-core",
+  "display_name": "Personal Core Identity",
+  "enabled_in_all": true,
+  "role": "core",
+  "template": "core"
+}
